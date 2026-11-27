@@ -30,12 +30,11 @@ st.set_page_config(
 
 # -----------------------------------------------------------------------------
 # 3. LEITURA DOS DADOS
-# O arquivo CSV deve estar na mesma pasta deste main.py no GitHub.
+# O arquivo CSV deve estar na mesma pasta deste dashboard.py no GitHub.
 # Se o nome do seu arquivo for diferente, troque apenas a linha abaixo.
 # -----------------------------------------------------------------------------
-ARQUIVO = 'vacinacao_corrigido.csv'
 
-df = pd.read_csv(ARQUIVO)
+df = pd.read_csv('vacinacao_corrigido.csv')
 
 
 # -----------------------------------------------------------------------------
